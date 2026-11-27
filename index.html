@@ -79,12 +79,21 @@ h2.sec{font-size:26px;color:var(--red);text-decoration:underline;text-decoration
 function I(n){return '<span class="ms">'+n+'</span>'}
 var TI={"🚃":"train","🚌":"directions_bus","🛫":"flight","🚇":"subway","🚶":"directions_walk"};
 function T(t){var k=Array.from(t)[0];return TI[k]?I(TI[k])+' '+t.slice(k.length):t}
+<<<<<<< HEAD:去看ACAね｜大阪・奈良 6 天旅遊書.html
 var HT="東横INN 大阪難波日本橋",CH="百夫長飯店 Classic 奈良",HOME="[REMOVED ADDRESS]40號 新北市",TP="桃園國際機場第二航廈";
 var Q={"[REMOVED ADDRESS] 40 號":HOME,"回到[REMOVED ADDRESS] 40 號":HOME,"桃園機場 報到":TP,"桃園機場 第二航廈":TP,"抵達關西國際機場":"關西國際機場","東横INN 大阪難波日本橋":HT,"回飯店休息":HT,"東横INN 出發":HT,"東横INN 退房":HT,"回東横INN 取行李":HT,"Restaurant Kamukura 難波店":"Restaurant Kamukura Namba Branch","露天神社（阿初天神）":"露天神社 大阪","Kishimen Amano":"Kishimen Amano 梅田","任天堂博物館":"任天堂博物館 宇治","百夫長飯店退房":CH,"百夫長飯店 入住":CH,"ゆき亭":"ゆき亭 奈良町","平城宮跡歷史公園":"平城宮跡歷史公園","AB飯店 奈良 入住":"AB飯店 奈良","AB飯店 奈良 寄放行李":"AB飯店 奈良","奈良駅西口バス停":"奈良駅西口 バス停","朱雀門（平城宮跡）":"朱雀門 平城宮跡","活動場內領取演唱會周邊":"平城宮跡歷史公園","AB飯店 退房出發":"AB飯店 奈良","自由行動":null};
 function L(n){var q=n in Q?Q[n]:n;if(!q)return n;return '<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener">'+n+' '+I("location_on")+'</a>'}
 var D=[
 {c:"var(--red)",d:"10/06 (二)",t:"出發・抵達大阪",i:[
 ["home","09:45","[REMOVED ADDRESS] 40 號","出發，可以睡飽一點","🚇 新北環狀線 → 新北產業園區站轉乘桃園機場捷運，到「第二航廈站」，約 1 小時多"],
+=======
+var HT="東横INN 大阪難波日本橋",CH="百夫長飯店 Classic 奈良",HOME="[已移除地址]40號 新北市",TP="桃園國際機場第二航廈";
+var Q={"[已移除地址] 40 號":HOME,"回到[已移除地址] 40 號":HOME,"桃園機場 報到":TP,"桃園機場 第二航廈":TP,"抵達關西國際機場":"關西國際機場","東横INN 大阪難波日本橋":HT,"回飯店休息":HT,"東横INN 出發":HT,"東横INN 退房":HT,"回東横INN 取行李":HT,"Restaurant Kamukura 難波店":"Restaurant Kamukura Namba Branch","露天神社（阿初天神）":"露天神社 大阪","Kishimen Amano":"Kishimen Amano 梅田","任天堂博物館":"任天堂博物館 宇治","百夫長飯店退房":CH,"百夫長飯店 入住":CH,"ゆき亭":"ゆき亭 奈良町","平城宮跡歷史公園":"平城宮跡歷史公園","AB飯店 奈良 入住":"AB飯店 奈良","AB飯店 奈良 寄放行李":"AB飯店 奈良","奈良駅西口バス停":"奈良駅西口 バス停","朱雀門（平城宮跡）":"朱雀門 平城宮跡","活動場內領取演唱會周邊":"平城宮跡歷史公園","AB飯店 退房出發":"AB飯店 奈良","自由行動":null};
+function L(n){var q=n in Q?Q[n]:n;if(!q)return n;return '<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener">'+n+' '+I("location_on")+'</a>'}
+var D=[
+{c:"var(--red)",d:"10/06 (二)",t:"出發・抵達大阪",i:[
+["home","09:45","[已移除地址] 40 號","出發，可以睡飽一點","🚇 新北環狀線 → 新北產業園區站轉乘桃園機場捷運，到「第二航廈站」，約 1 小時多"],
+>>>>>>> d7decb3 (Rename 去看ACAね｜大阪・奈良 6 天旅遊書.html to index.html):index.html
 ["flight_takeoff","11:00","桃園機場 報到","搭機場捷運到<b>第二航廈</b>（BR130 於此報到）；13:35 起飛，起飛前約 2.5 小時到","🛫 長榮 BR130 約 2 小時 40 分"],
 ["flight_land","17:15","抵達關西國際機場","BR130 準點抵達；入境、領行李約 1 小時","🚃 南海電鐵到「難波」約 40–50 分，再步行至飯店"],
 ["hotel","18:22","東横INN 大阪難波日本橋","入住，放行李","🚌 約 11 分到餐廳（可步行）"],
@@ -130,7 +139,11 @@ tip:"周邊領取與入場流程請以主辦方公告為準。行李已先寄放
 ["hotel","09:00","AB飯店 退房出發","7:30 左右起床，慢慢吃早餐","🚃 約 1 小時 19 分到關西機場（近鐵＋南海，或機場巴士）"],
 ["flight_takeoff","10:19","抵達關西國際機場","長榮 <b>BR131</b> 13:10 起飛（日本時間），13:10 起飛前 2.5 小時，約 10:40 前完成報到","🛫 BR131 約 2 小時，預計 15:05 抵達桃園"],
 ["flight_land","15:05","桃園機場 第二航廈","BR131 預定抵達時間，入境、領行李後搭捷運回家","🚇 機場捷運 → 新北產業園區站轉環狀線回家"],
+<<<<<<< HEAD:去看ACAね｜大阪・奈良 6 天旅遊書.html
 ["home","18:11","回到[REMOVED ADDRESS] 40 號","旅程結束，辛苦了！"]],
+=======
+["home","18:11","回到[已移除地址] 40 號","旅程結束，辛苦了！"]],
+>>>>>>> d7decb3 (Rename 去看ACAね｜大阪・奈良 6 天旅遊書.html to index.html):index.html
 tip:"BR131 13:10 從關西機場起飛，15:05 抵達桃園第二航廈。出發前一晚把行李和票券先備好。"}];
 var n=document.getElementById("nav"),o=document.getElementById("days");
 D.forEach(function(x,k){
