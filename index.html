@@ -1,154 +1,515 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>去看ACAね｜大阪・奈良 6 天旅遊書</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,800&family=Kaisei+Decol:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0&display=swap">
-<style>
-:root{--red:#d1121f;--bg:#eaf3fb;--grid:#bcd6ee;--card:#fff;--ink:#a30f18;--sub:#c4545b;--pale:#fff1ef;--onred:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--red:#ff5560;--bg:#18202c;--grid:#2a3649;--card:#222c3b;--ink:#ffb3b8;--sub:#d98a90;--pale:#2e2a35;--onred:#2a0b0e}}
-:root[data-theme="dark"]{--red:#ff5560;--bg:#18202c;--grid:#2a3649;--card:#222c3b;--ink:#ffb3b8;--sub:#d98a90;--pale:#2e2a35;--onred:#2a0b0e}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font-family:"Kaisei Decol","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.7}
-.ms{font-family:"Material Symbols Rounded";font-weight:normal;font-style:normal;font-size:1.15em;line-height:1;vertical-align:-.2em;display:inline-block;letter-spacing:normal;text-transform:none;white-space:nowrap;font-feature-settings:"liga"}
-.sc{height:22px;background:radial-gradient(circle at 50% 0,var(--red) 19px,transparent 20px) 0 0/40px 22px repeat-x}
-.sc.b{background:radial-gradient(circle at 50% 100%,var(--red) 19px,transparent 20px) 0 0/40px 22px repeat-x}
-.wrap{max-width:720px;margin:0 auto;padding:22px 16px 40px}
-h1,h2,h3{margin:0;font-family:"Playfair Display","Kaisei Decol","Noto Sans TC",serif;font-style:italic;font-weight:800}
-.title{position:relative;border:3px solid var(--red);border-radius:32px;background:var(--card);text-align:center;margin:18px 0 26px;overflow:hidden}
-.title h1{font-size:40px;color:var(--red);padding:24px 12px 14px}
-.row{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--red);font-weight:700;letter-spacing:.08em}
-.row div{padding:10px}.row div+div{border-left:3px solid var(--red)}
-.row.one{grid-template-columns:1fr}
-.fl{position:absolute;right:14px;top:12px;color:var(--red);font-size:34px}
-nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 14px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:linear-gradient(var(--bg) 75%,transparent)}
-nav a{flex:none;text-decoration:none;background:var(--red);color:var(--onred);padding:4px 16px;border-radius:999px;font-size:14px;font-weight:700}
-section{margin:26px 0}
-h2.sec{font-size:26px;color:var(--red);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px;margin-bottom:14px}
-.day{background:var(--card);border:3px solid var(--red);border-radius:26px;overflow:hidden}
-.dh{padding:16px 20px 12px;border-bottom:3px dotted var(--red);display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap}
-.dh h2{font-size:34px;color:var(--red)}.dh .tt{font-weight:700}
-.dt{background:var(--red);color:var(--onred);border-radius:999px;padding:1px 14px;font-size:14px;font-weight:700}
-.tl{padding:16px 18px 6px}
-.it{display:flex;gap:12px;padding-bottom:4px;position:relative}.it.lk::after{content:"";position:absolute;left:18.5px;top:40px;bottom:0;border-left:3px dotted var(--red)}
-.ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red);color:var(--onred);display:grid;place-items:center;font-size:22px}
-.tm{font-size:13px;color:var(--red);font-weight:700;letter-spacing:.06em}
-.nm{font-weight:700}.nm a,.box h3 a{color:inherit;text-decoration:underline dotted;text-underline-offset:4px}.nm a .ms{font-size:1em;color:var(--red)}.nt{font-size:13.5px;color:var(--sub)}
-.hop{margin-left:18.5px;border-left:3px dotted var(--red);padding:4px 0 12px 20px}
-.tr{font-size:12.5px;border:2px solid var(--red);border-radius:999px;padding:2px 12px;background:var(--pale);display:inline-block}
-.tip{margin:6px 16px 18px;padding:10px 16px;background:var(--red);color:var(--onred);border-radius:18px;font-size:14px;font-weight:500}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.box{background:var(--card);border:3px solid var(--red);border-radius:22px;padding:14px 16px}
-.box h3{font-size:17px;margin-bottom:4px;color:var(--red)}
-.ck label{display:block;padding:3px 0;cursor:pointer}.ck input{accent-color:var(--red)}
-.fill{border-bottom:2px solid var(--red);display:inline-block;min-width:70px}
-.ty{border:3px solid var(--red);border-radius:26px;background:var(--card);text-align:center;padding:20px;margin-top:28px}
-.ty h2{font-size:30px;color:var(--red)}.ty p{margin:2px 0 0;color:var(--sub);font-size:13px}
-</style></head><body>
-<div class="sc"></div>
-<div class="wrap">
-<div class="title"><span class="ms fl">local_florist</span><h1>去看ACAね</h1>
-<div class="row"><div>大阪 ・ 奈良</div><div>6 DAYS 5 NIGHTS</div></div>
-<div class="row one"><div>2026.10.06 (二) → 10.11 (日)</div></div></div>
-<nav id="nav"></nav>
-<section><h2 class="sec">Hotels</h2><div class="grid">
-<div class="box"><h3><span class="ms">hotel</span> <a href="https://www.google.com/maps/search/?api=1&query=東横INN%20大阪難波日本橋" target="_blank" rel="noopener">東横INN 大阪難波日本橋</a></h3><div class="nt">10/06 – 10/09（3 晚）<br>免費早餐、房客洗衣設施<br>10/09 退房後可寄放行李</div></div>
-<div class="box"><h3><span class="ms">hotel</span> <a href="https://www.google.com/maps/search/?api=1&query=百夫長飯店%20Classic%20奈良" target="_blank" rel="noopener">百夫長飯店 Classic 奈良</a></h3><div class="nt">10/09 – 10/10（1 晚）<br>10/09 中午先寄放行李<br>10/10 一早退房</div></div>
-<div class="box"><h3><span class="ms">hotel</span> <a href="https://www.google.com/maps/search/?api=1&query=AB飯店%20奈良" target="_blank" rel="noopener">AB飯店 奈良</a></h3><div class="nt">10/10 – 10/11（1 晚）<br>10/10 一早先寄放行李（JR 奈良站步行約 2 分），15:00 起可入住</div></div>
-</div></section>
-<div id="days"></div>
-<section><h2 class="sec">Transport</h2><div class="grid">
-<div class="box"><h3><span class="ms">flight</span> 機場 ↔ 大阪</h3><div class="nt">南海電鐵：關西機場 ⇄ 難波，約 40–50 分，飯店在難波日本橋附近</div></div>
-<div class="box"><h3><span class="ms">train</span> 大阪 ↔ 奈良</h3><div class="nt">近鐵：難波 ⇄ 近鐵奈良，約 40 分，快速急行不需加價</div></div>
-<div class="box"><h3><span class="ms">subway</span> 市區移動</h3><div class="nt">地鐵＋IC 卡最方便，Google Maps 查詢當日實際班次</div></div>
-</div><p class="nt">以上為一般行程估算，出發當天請再查一次即時班次。</p></section>
-<section><h2 class="sec">Checklist</h2><div class="box ck">
-<label><input type="checkbox"> 護照（效期 6 個月以上）</label>
-<label><input type="checkbox"> Visit Japan Web 填寫完成</label>
-<label><input type="checkbox"> 網卡 / eSIM</label>
-<label><input type="checkbox"> ICOCA / 交通 IC 卡</label>
-<label><input type="checkbox"> 任天堂博物館票券（已購）</label>
-<label><input type="checkbox"> 日圓現金與信用卡</label>
-<label><input type="checkbox"> 轉接頭、行動電源（隨身）</label>
-<label><input type="checkbox"> 退稅用護照、購物袋</label>
-</div></section>
-<div class="ty"><h2>Thank you</h2><p>Created by 李孟潔 ・ 去趣出品改編</p></div>
-</div>
-<div class="sc b"></div>
-<script>
-function I(n){return '<span class="ms">'+n+'</span>'}
-var TI={"🚃":"train","🚌":"directions_bus","🛫":"flight","🚇":"subway","🚶":"directions_walk"};
-function T(t){var k=Array.from(t)[0];return TI[k]?I(TI[k])+' '+t.slice(k.length):t}
-<<<<<<< HEAD:去看ACAね｜大阪・奈良 6 天旅遊書.html
-var HT="東横INN 大阪難波日本橋",CH="百夫長飯店 Classic 奈良",HOME="[REMOVED ADDRESS]40號 新北市",TP="桃園國際機場第二航廈";
-var Q={"[REMOVED ADDRESS] 40 號":HOME,"回到[REMOVED ADDRESS] 40 號":HOME,"桃園機場 報到":TP,"桃園機場 第二航廈":TP,"抵達關西國際機場":"關西國際機場","東横INN 大阪難波日本橋":HT,"回飯店休息":HT,"東横INN 出發":HT,"東横INN 退房":HT,"回東横INN 取行李":HT,"Restaurant Kamukura 難波店":"Restaurant Kamukura Namba Branch","露天神社（阿初天神）":"露天神社 大阪","Kishimen Amano":"Kishimen Amano 梅田","任天堂博物館":"任天堂博物館 宇治","百夫長飯店退房":CH,"百夫長飯店 入住":CH,"ゆき亭":"ゆき亭 奈良町","平城宮跡歷史公園":"平城宮跡歷史公園","AB飯店 奈良 入住":"AB飯店 奈良","AB飯店 奈良 寄放行李":"AB飯店 奈良","奈良駅西口バス停":"奈良駅西口 バス停","朱雀門（平城宮跡）":"朱雀門 平城宮跡","活動場內領取演唱會周邊":"平城宮跡歷史公園","AB飯店 退房出發":"AB飯店 奈良","自由行動":null};
-function L(n){var q=n in Q?Q[n]:n;if(!q)return n;return '<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener">'+n+' '+I("location_on")+'</a>'}
-var D=[
-{c:"var(--red)",d:"10/06 (二)",t:"出發・抵達大阪",i:[
-["home","09:45","[REMOVED ADDRESS] 40 號","出發，可以睡飽一點","🚇 新北環狀線 → 新北產業園區站轉乘桃園機場捷運，到「第二航廈站」，約 1 小時多"],
-=======
-var HT="東横INN 大阪難波日本橋",CH="百夫長飯店 Classic 奈良",HOME="[已移除地址]40號 新北市",TP="桃園國際機場第二航廈";
-var Q={"[已移除地址] 40 號":HOME,"回到[已移除地址] 40 號":HOME,"桃園機場 報到":TP,"桃園機場 第二航廈":TP,"抵達關西國際機場":"關西國際機場","東横INN 大阪難波日本橋":HT,"回飯店休息":HT,"東横INN 出發":HT,"東横INN 退房":HT,"回東横INN 取行李":HT,"Restaurant Kamukura 難波店":"Restaurant Kamukura Namba Branch","露天神社（阿初天神）":"露天神社 大阪","Kishimen Amano":"Kishimen Amano 梅田","任天堂博物館":"任天堂博物館 宇治","百夫長飯店退房":CH,"百夫長飯店 入住":CH,"ゆき亭":"ゆき亭 奈良町","平城宮跡歷史公園":"平城宮跡歷史公園","AB飯店 奈良 入住":"AB飯店 奈良","AB飯店 奈良 寄放行李":"AB飯店 奈良","奈良駅西口バス停":"奈良駅西口 バス停","朱雀門（平城宮跡）":"朱雀門 平城宮跡","活動場內領取演唱會周邊":"平城宮跡歷史公園","AB飯店 退房出發":"AB飯店 奈良","自由行動":null};
-function L(n){var q=n in Q?Q[n]:n;if(!q)return n;return '<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)+'" target="_blank" rel="noopener">'+n+' '+I("location_on")+'</a>'}
-var D=[
-{c:"var(--red)",d:"10/06 (二)",t:"出發・抵達大阪",i:[
-["home","09:45","[已移除地址] 40 號","出發，可以睡飽一點","🚇 新北環狀線 → 新北產業園區站轉乘桃園機場捷運，到「第二航廈站」，約 1 小時多"],
->>>>>>> d7decb3 (Rename 去看ACAね｜大阪・奈良 6 天旅遊書.html to index.html):index.html
-["flight_takeoff","11:00","桃園機場 報到","搭機場捷運到<b>第二航廈</b>（BR130 於此報到）；13:35 起飛，起飛前約 2.5 小時到","🛫 長榮 BR130 約 2 小時 40 分"],
-["flight_land","17:15","抵達關西國際機場","BR130 準點抵達；入境、領行李約 1 小時","🚃 南海電鐵到「難波」約 40–50 分，再步行至飯店"],
-["hotel","18:22","東横INN 大阪難波日本橋","入住，放行李","🚌 約 11 分到餐廳（可步行）"],
-["ramen_dining","19:01","Restaurant Kamukura 難波店","晚餐拉麵","🚶 步行約 8 分"],
-["shopping_bag","20:09","Namba LOFT","逛街、買伴手禮","🚶 返回飯店"],
-["bedtime","21:17","回飯店休息",""]],
-tip:"IC 卡可在關西機場購買或用手機加值，南海電鐵購票前先看清楚是否為指定席特急。"},
-{c:"var(--red)",d:"10/07 (三)",t:"任天堂博物館之日",i:[
-["hotel","08:00","東横INN 出發","吃免費早餐","🚃 難波 → 京都方向，單程約 1 小時 08 分（轉乘一次左右）"],
-["sports_esports","10:08","任天堂博物館","停留約 4 小時（票已購）；最近車站為近鐵小倉站／JR 小倉站，步行約 5 分","🚃 返程約 1 小時 04 分"],
-["hotel","15:12","回飯店休息","晚上自由活動"]],
-tip:"入場請帶好電子票券與護照。車站離開館有點距離的話請預留彈性時間。"},
-{c:"var(--red)",d:"10/08 (四)",t:"大阪神社・美食散步",i:[
-["temple_buddhist","09:15","住吉大社","約 1 小時，古老神社與靜謐庭園","🚃 地下鐵／電車約 32 分"],
-["temple_buddhist","10:47","露天神社（阿初天神）","情侶祈求愛情長久的小神社","🚃 約 19 分"],
-["museum","12:01","大阪生活今昔館","約 2 小時，重現昔日大阪街景（天神橋筋六丁目站附近）","🚃 約 19 分"],
-["ramen_dining","14:20","Kishimen Amano","午餐（梅田）","🚶 步行約 8 分"],
-["shopping_bag","15:28","LUCUA Osaka LOFT","逛街","🚶 步行"],
-["redeem","16:31","寶可夢中心 大阪","約 1 小時","🚶 步行約 5 分"],
-["icecream","17:36","興部牛奶站 阪神梅田本店","甜點","🚃 約 23 分"],
-["bakery_dining","18:59","CANELÉ du JAPON 櫻川店","<b>（二選一，擇日去）</b>另一天為 10/09 上午","🚃 前往晚餐"],
-["rice_bowl","20:17","自然とお肉 green","晚餐，招牌親子丼","🚃 搭電車回難波（時間以當日地圖查詢為準）"],
-["hotel","約 21:30","回飯店休息","洗澡，順便整理明天要搬去奈良的行李"]],
-tip:"今天行程滿，若想把可麗露留到明天，可以直接少一站、晚餐時間會更從容。"},
-{c:"var(--red)",d:"10/09 (五)",t:"移動日：大阪 → 奈良",i:[
-["hotel","08:00","東横INN 退房","行李先放著","🚃 約 24 分"],
-["bakery_dining","10:24","CANELÉ du JAPON 櫻川店","<b>（二選一，擇日去）</b>約 40 分鐘","🚃 約 24 分，回飯店取行李"],
-["hotel","11:28","回東横INN 取行李","短暫停留 10 分鐘","🚃 近鐵 難波 → 近鐵奈良，約 40 分（快速急行）"],
-["luggage","12:25","百夫長飯店 Classic 奈良","寄放行李","🚌 約 29 分"],
-["restaurant","13:09","ゆき亭","午餐","🚶 步行約 2 分"],
-["toys","14:11","奈良町機關玩具館","約 1 小時","🚃 返回飯店"],
-["hotel","15:41","百夫長飯店 入住","休息"]],
-tip:"今天要搬行李，輕裝出門。若可麗露已在 10/08 吃過，上午可改成睡晚一點。"},
-{c:"var(--red)",d:"10/10 (六)",t:"文禍伝雷与奈良秋の散楽",i:[
-["luggage","約 08:00","百夫長飯店 退房","先把行李帶去 AB飯店寄放","🚶 步行約 10 分到 AB飯店"],
-["hotel","約 08:10","AB飯店 奈良 寄放行李","辦手續約 10 分；入住 15:00 起，入住前可寄放行李","🚶 步行約 5 分到奈良駅西口バス停"],
-["directions_bus","約 08:25","奈良駅西口バス停","約 08:30 搭 164 號公車；班次以當日查詢為準，若錯過一班還有緩衝","🚌 搭 7 站約 10 分到朱雀門広場前"],
-["account_balance","約 08:40","朱雀門（平城宮跡）","約 08:40 抵達，09:00 前到場","🚶 步行進入活動場內"],
-["redeem","10:15","活動場內領取演唱會周邊","10:15 在場內領取"],
-["hotel","晚上","AB飯店 奈良 入住","活動結束後回飯店，最後一晚"]],
-tip:"周邊領取與入場流程請以主辦方公告為準。行李已先寄放，可以輕裝參加活動。"},
-{c:"var(--red)",d:"10/11 (日)",t:"返程回家",i:[
-["hotel","09:00","AB飯店 退房出發","7:30 左右起床，慢慢吃早餐","🚃 約 1 小時 19 分到關西機場（近鐵＋南海，或機場巴士）"],
-["flight_takeoff","10:19","抵達關西國際機場","長榮 <b>BR131</b> 13:10 起飛（日本時間），13:10 起飛前 2.5 小時，約 10:40 前完成報到","🛫 BR131 約 2 小時，預計 15:05 抵達桃園"],
-["flight_land","15:05","桃園機場 第二航廈","BR131 預定抵達時間，入境、領行李後搭捷運回家","🚇 機場捷運 → 新北產業園區站轉環狀線回家"],
-<<<<<<< HEAD:去看ACAね｜大阪・奈良 6 天旅遊書.html
-["home","18:11","回到[REMOVED ADDRESS] 40 號","旅程結束，辛苦了！"]],
-=======
-["home","18:11","回到[已移除地址] 40 號","旅程結束，辛苦了！"]],
->>>>>>> d7decb3 (Rename 去看ACAね｜大阪・奈良 6 天旅遊書.html to index.html):index.html
-tip:"BR131 13:10 從關西機場起飛，15:05 抵達桃園第二航廈。出發前一晚把行李和票券先備好。"}];
-var n=document.getElementById("nav"),o=document.getElementById("days");
-D.forEach(function(x,k){
-n.innerHTML+='<a href="#d'+k+'">Day '+(k+1)+'</a>';
-var h='<section id="d'+k+'"><div class="day"><div class="dh"><div><h2>Day '+(k+1)+'</h2><div class="tt">'+x.t+'</div></div><span class="dt">'+x.d+'</span></div><div class="tl">';
-x.i.forEach(function(s,j){h+='<div class="it'+(s[4]&&j<x.i.length-1?' lk':'')+'"><div class="ic">'+I(s[0])+'</div><div><div class="tm">'+s[1]+'</div><div class="nm">'+L(s[2])+'</div><div class="nt">'+s[3]+'</div></div></div>'+(s[4]&&j<x.i.length-1?'<div class="hop"><span class="tr">'+T(s[4])+'</span></div>':'')});
-o.innerHTML+=h+'</div><div class="tip">'+I('tips_and_updates')+' '+x.tip+'</div></div></section>'});
-</script></body></html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>去看ACAね｜大阪・奈良 6 天旅遊書</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,800&family=Kaisei+Decol:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0&display=swap">
+    <style>
+        :root {
+            --red: #d1121f;
+            --bg: #eaf3fb;
+            --grid: #bcd6ee;
+            --card: #fff;
+            --ink: #a30f18;
+            --sub: #c4545b;
+            --pale: #fff1ef;
+            --onred: #fff;
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px)
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root:not([data-theme="light"]) {
+                --red: #ff5560;
+                --bg: #18202c;
+                --grid: #2a3649;
+                --card: #222c3b;
+                --ink: #ffb3b8;
+                --sub: #d98a90;
+                --pale: #2e2a35;
+                --onred: #2a0b0e
+            }
+        }
+
+        :root[data-theme="dark"] {
+            --red: #ff5560;
+            --bg: #18202c;
+            --grid: #2a3649;
+            --card: #222c3b;
+            --ink: #ffb3b8;
+            --sub: #d98a90;
+            --pale: #2e2a35;
+            --onred: #2a0b0e
+        }
+
+        html {
+            scroll-padding-top: env(safe-area-inset-top, 0px)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg);
+            background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+            background-size: 28px 28px;
+            color: var(--ink);
+            font-family: "Kaisei Decol", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+            line-height: 1.7
+        }
+
+        .ms {
+            font-family: "Material Symbols Rounded";
+            font-weight: normal;
+            font-style: normal;
+            font-size: 1.15em;
+            line-height: 1;
+            vertical-align: -.2em;
+            display: inline-block;
+            letter-spacing: normal;
+            text-transform: none;
+            white-space: nowrap;
+            font-feature-settings: "liga"
+        }
+
+        .sc {
+            height: 22px;
+            background: radial-gradient(circle at 50% 0, var(--red) 19px, transparent 20px) 0 0/40px 22px repeat-x
+        }
+
+        .sc.b {
+            background: radial-gradient(circle at 50% 100%, var(--red) 19px, transparent 20px) 0 0/40px 22px repeat-x
+        }
+
+        .wrap {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 22px 16px 40px
+        }
+
+        h1,
+        h2,
+        h3 {
+            margin: 0;
+            font-family: "Playfair Display", "Kaisei Decol", "Noto Sans TC", serif;
+            font-style: italic;
+            font-weight: 800
+        }
+
+        .title {
+            position: relative;
+            border: 3px solid var(--red);
+            border-radius: 32px;
+            background: var(--card);
+            text-align: center;
+            margin: 18px 0 26px;
+            overflow: hidden
+        }
+
+        .title h1 {
+            font-size: 40px;
+            color: var(--red);
+            padding: 24px 12px 14px
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-top: 3px solid var(--red);
+            font-weight: 700;
+            letter-spacing: .08em
+        }
+
+        .row div {
+            padding: 10px
+        }
+
+        .row div+div {
+            border-left: 3px solid var(--red)
+        }
+
+        .row.one {
+            grid-template-columns: 1fr
+        }
+
+        .fl {
+            position: absolute;
+            right: 14px;
+            top: 12px;
+            color: var(--red);
+            font-size: 34px
+        }
+
+        nav {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding: 6px 0 14px;
+            position: sticky;
+            top: env(safe-area-inset-top, 0px);
+            z-index: 5;
+            background: linear-gradient(var(--bg) 75%, transparent)
+        }
+
+        nav a {
+            flex: none;
+            text-decoration: none;
+            background: var(--red);
+            color: var(--onred);
+            padding: 4px 16px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 700
+        }
+
+        section {
+            margin: 26px 0
+        }
+
+        h2.sec {
+            font-size: 26px;
+            color: var(--red);
+            text-decoration: underline;
+            text-decoration-thickness: 3px;
+            text-underline-offset: 5px;
+            margin-bottom: 14px
+        }
+
+        .day {
+            background: var(--card);
+            border: 3px solid var(--red);
+            border-radius: 26px;
+            overflow: hidden
+        }
+
+        .dh {
+            padding: 16px 20px 12px;
+            border-bottom: 3px dotted var(--red);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 10px;
+            flex-wrap: wrap
+        }
+
+        .dh h2 {
+            font-size: 34px;
+            color: var(--red)
+        }
+
+        .dh .tt {
+            font-weight: 700
+        }
+
+        .dt {
+            background: var(--red);
+            color: var(--onred);
+            border-radius: 999px;
+            padding: 1px 14px;
+            font-size: 14px;
+            font-weight: 700
+        }
+
+        .tl {
+            padding: 16px 18px 6px
+        }
+
+        .it {
+            display: flex;
+            gap: 12px;
+            padding-bottom: 4px;
+            position: relative
+        }
+
+        .it.lk::after {
+            content: "";
+            position: absolute;
+            left: 18.5px;
+            top: 40px;
+            bottom: 0;
+            border-left: 3px dotted var(--red)
+        }
+
+        .ic {
+            flex: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--red);
+            color: var(--onred);
+            display: grid;
+            place-items: center;
+            font-size: 22px
+        }
+
+        .tm {
+            font-size: 13px;
+            color: var(--red);
+            font-weight: 700;
+            letter-spacing: .06em
+        }
+
+        .nm {
+            font-weight: 700
+        }
+
+        .nm a,
+        .box h3 a {
+            color: inherit;
+            text-decoration: underline dotted;
+            text-underline-offset: 4px
+        }
+
+        .nm a .ms {
+            font-size: 1em;
+            color: var(--red)
+        }
+
+        .nt {
+            font-size: 13.5px;
+            color: var(--sub)
+        }
+
+        .hop {
+            margin-left: 18.5px;
+            border-left: 3px dotted var(--red);
+            padding: 4px 0 12px 20px
+        }
+
+        .tr {
+            font-size: 12.5px;
+            border: 2px solid var(--red);
+            border-radius: 999px;
+            padding: 2px 12px;
+            background: var(--pale);
+            display: inline-block
+        }
+
+        .tip {
+            margin: 6px 16px 18px;
+            padding: 10px 16px;
+            background: var(--red);
+            color: var(--onred);
+            border-radius: 18px;
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        .grid {
+            display: grid;
+            gap: 12px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
+        }
+
+        .box {
+            background: var(--card);
+            border: 3px solid var(--red);
+            border-radius: 22px;
+            padding: 14px 16px
+        }
+
+        .box h3 {
+            font-size: 17px;
+            margin-bottom: 4px;
+            color: var(--red)
+        }
+
+        .ck label {
+            display: block;
+            padding: 3px 0;
+            cursor: pointer
+        }
+
+        .ck input {
+            accent-color: var(--red)
+        }
+
+        .fill {
+            border-bottom: 2px solid var(--red);
+            display: inline-block;
+            min-width: 70px
+        }
+
+        .ty {
+            border: 3px solid var(--red);
+            border-radius: 26px;
+            background: var(--card);
+            text-align: center;
+            padding: 20px;
+            margin-top: 28px
+        }
+
+        .ty h2 {
+            font-size: 30px;
+            color: var(--red)
+        }
+
+        .ty p {
+            margin: 2px 0 0;
+            color: var(--sub);
+            font-size: 13px
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sc"></div>
+    <div class="wrap">
+        <div class="title"><span class="ms fl">local_florist</span>
+            <h1>去看ACAね</h1>
+            <div class="row">
+                <div>大阪 ・ 奈良</div>
+                <div>6 DAYS 5 NIGHTS</div>
+            </div>
+            <div class="row one">
+                <div>2026.10.06 (二) → 10.11 (日)</div>
+            </div>
+        </div>
+        <nav id="nav"></nav>
+        <section>
+            <h2 class="sec">Hotels</h2>
+            <div class="grid">
+                <div class="box">
+                    <h3><span class="ms">hotel</span> <a
+                            href="https://www.google.com/maps/search/?api=1&query=東横INN%20大阪難波日本橋" target="_blank"
+                            rel="noopener">東横INN 大阪難波日本橋</a></h3>
+                    <div class="nt">10/06 – 10/09（3 晚）<br>免費早餐、房客洗衣設施<br>10/09 退房後可寄放行李</div>
+                </div>
+                <div class="box">
+                    <h3><span class="ms">hotel</span> <a
+                            href="https://www.google.com/maps/search/?api=1&query=百夫長飯店%20Classic%20奈良" target="_blank"
+                            rel="noopener">百夫長飯店 Classic 奈良</a></h3>
+                    <div class="nt">10/09 – 10/10（1 晚）<br>10/09 中午先寄放行李<br>10/10 一早退房</div>
+                </div>
+                <div class="box">
+                    <h3><span class="ms">hotel</span> <a
+                            href="https://www.google.com/maps/search/?api=1&query=AB飯店%20奈良" target="_blank"
+                            rel="noopener">AB飯店 奈良</a></h3>
+                    <div class="nt">10/10 – 10/11（1 晚）<br>10/10 一早先寄放行李（JR 奈良站步行約 2 分），15:00 起可入住</div>
+                </div>
+            </div>
+        </section>
+        <div id="days"></div>
+        <section>
+            <h2 class="sec">Transport</h2>
+            <div class="grid">
+                <div class="box">
+                    <h3><span class="ms">flight</span> 機場 ↔ 大阪</h3>
+                    <div class="nt">南海電鐵：關西機場 ⇄ 難波，約 40–50 分，飯店在難波日本橋附近</div>
+                </div>
+                <div class="box">
+                    <h3><span class="ms">train</span> 大阪 ↔ 奈良</h3>
+                    <div class="nt">近鐵：難波 ⇄ 近鐵奈良，約 40 分，快速急行不需加價</div>
+                </div>
+                <div class="box">
+                    <h3><span class="ms">subway</span> 市區移動</h3>
+                    <div class="nt">地鐵＋IC 卡最方便，Google Maps 查詢當日實際班次</div>
+                </div>
+            </div>
+            <p class="nt">以上為一般行程估算，出發當天請再查一次即時班次。</p>
+        </section>
+        <section>
+            <h2 class="sec">Checklist</h2>
+            <div class="box ck">
+                <label><input type="checkbox"> 護照（效期 6 個月以上）</label>
+                <label><input type="checkbox"> Visit Japan Web 填寫完成</label>
+                <label><input type="checkbox"> 網卡 / eSIM</label>
+                <label><input type="checkbox"> ICOCA / 交通 IC 卡</label>
+                <label><input type="checkbox"> 任天堂博物館票券（已購）</label>
+                <label><input type="checkbox"> 日圓現金與信用卡</label>
+                <label><input type="checkbox"> 轉接頭、行動電源（隨身）</label>
+                <label><input type="checkbox"> 退稅用護照、購物袋</label>
+            </div>
+        </section>
+        <div class="ty">
+            <h2>Thank you</h2>
+            <p>Created by 李孟潔 ・ 去趣出品改編</p>
+        </div>
+    </div>
+    <div class="sc b"></div>
+    <script>
+        function I(n) { return '<span class="ms">' + n + '</span>' }
+        var TI = { "🚃": "train", "🚌": "directions_bus", "🛫": "flight", "🚇": "subway", "🚶": "directions_walk" };
+        function T(t) { var k = Array.from(t)[0]; return TI[k] ? I(TI[k]) + ' ' + t.slice(k.length) : t }
+        var HT = "東横INN 大阪難波日本橋", CH = "百夫長飯店 Classic 奈良", HOME = "台灣某處", TP = "桃園國際機場第二航廈";
+        var Q = { "台灣某處": HOME, "回到台灣某處": HOME, "桃園機場 報到": TP, "桃園機場 第二航廈": TP, "抵達關西國際機場": "關西國際機場", "東横INN 大阪難波日本橋": HT, "回飯店休息": HT, "東横INN 出發": HT, "東横INN 退房": HT, "回東横INN 取行李": HT, "Restaurant Kamukura 難波店": "Restaurant Kamukura Namba Branch", "露天神社（阿初天神）": "露天神社 大阪", "Kishimen Amano": "Kishimen Amano 梅田", "任天堂博物館": "任天堂博物館 宇治", "百夫長飯店退房": CH, "百夫長飯店 入住": CH, "ゆき亭": "ゆき亭 奈良町", "平城宮跡歷史公園": "平城宮跡歷史公園", "AB飯店 奈良 入住": "AB飯店 奈良", "AB飯店 奈良 寄放行李": "AB飯店 奈良", "奈良駅西口バス停": "奈良駅西口 バス停", "朱雀門（平城宮跡）": "朱雀門 平城宮跡", "活動場內領取演唱會周邊": "平城宮跡歷史公園", "AB飯店 退房出發": "AB飯店 奈良", "自由行動": null };
+        function L(n) { var q = n in Q ? Q[n] : n; if (!q) return n; return '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q) + '" target="_blank" rel="noopener">' + n + ' ' + I("location_on") + '</a>' }
+        var D = [
+            {
+                c: "var(--red)", d: "10/06 (二)", t: "出發・抵達大阪", i: [
+                    ["home", "09:45", "台灣某處", "出發，可以睡飽一點", "🚇 新北環狀線 → 新北產業園區站轉乘桃園機場捷運，到「第二航廈站」，約 1 小時多"],
+                    ["flight_takeoff", "11:00", "桃園機場 報到", "搭機場捷運到<b>第二航廈</b>（BR130 於此報到）；13:35 起飛，起飛前約 2.5 小時到", "🛫 長榮 BR130 約 2 小時 40 分"],
+                    ["flight_land", "17:15", "抵達關西國際機場", "BR130 準點抵達；入境、領行李約 1 小時", "🚃 南海電鐵到「難波」約 40–50 分，再步行至飯店"],
+                    ["hotel", "18:22", "東横INN 大阪難波日本橋", "入住，放行李", "🚌 約 11 分到餐廳（可步行）"],
+                    ["ramen_dining", "19:01", "Restaurant Kamukura 難波店", "晚餐拉麵", "🚶 步行約 8 分"],
+                    ["shopping_bag", "20:09", "Namba LOFT", "逛街、買伴手禮", "🚶 返回飯店"],
+                    ["bedtime", "21:17", "回飯店休息", ""]],
+                tip: "IC 卡可在關西機場購買或用手機加值，南海電鐵購票前先看清楚是否為指定席特急。"
+            },
+            {
+                c: "var(--red)", d: "10/07 (三)", t: "任天堂博物館之日", i: [
+                    ["hotel", "08:00", "東横INN 出發", "吃免費早餐", "🚃 難波 → 京都方向，單程約 1 小時 08 分（轉乘一次左右）"],
+                    ["sports_esports", "10:08", "任天堂博物館", "停留約 4 小時（票已購）；最近車站為近鐵小倉站／JR 小倉站，步行約 5 分", "🚃 返程約 1 小時 04 分"],
+                    ["hotel", "15:12", "回飯店休息", "晚上自由活動"]],
+                tip: "入場請帶好電子票券與護照。車站離開館有點距離的話請預留彈性時間。"
+            },
+            {
+                c: "var(--red)", d: "10/08 (四)", t: "大阪神社・美食散步", i: [
+                    ["temple_buddhist", "09:15", "住吉大社", "約 1 小時，古老神社與靜謐庭園", "🚃 地下鐵／電車約 32 分"],
+                    ["temple_buddhist", "10:47", "露天神社（阿初天神）", "情侶祈求愛情長久的小神社", "🚃 約 19 分"],
+                    ["museum", "12:01", "大阪生活今昔館", "約 2 小時，重現昔日大阪街景（天神橋筋六丁目站附近）", "🚃 約 19 分"],
+                    ["ramen_dining", "14:20", "Kishimen Amano", "午餐（梅田）", "🚶 步行約 8 分"],
+                    ["shopping_bag", "15:28", "LUCUA Osaka LOFT", "逛街", "🚶 步行"],
+                    ["redeem", "16:31", "寶可夢中心 大阪", "約 1 小時", "🚶 步行約 5 分"],
+                    ["icecream", "17:36", "興部牛奶站 阪神梅田本店", "甜點", "🚃 約 23 分"],
+                    ["bakery_dining", "18:59", "CANELÉ du JAPON 櫻川店", "<b>（二選一，擇日去）</b>另一天為 10/09 上午", "🚃 前往晚餐"],
+                    ["rice_bowl", "20:17", "自然とお肉 green", "晚餐，招牌親子丼", "🚃 搭電車回難波（時間以當日地圖查詢為準）"],
+                    ["hotel", "約 21:30", "回飯店休息", "洗澡，順便整理明天要搬去奈良的行李"]],
+                tip: "今天行程滿，若想把可麗露留到明天，可以直接少一站、晚餐時間會更從容。"
+            },
+            {
+                c: "var(--red)", d: "10/09 (五)", t: "移動日：大阪 → 奈良", i: [
+                    ["hotel", "08:00", "東横INN 退房", "行李先放著", "🚃 約 24 分"],
+                    ["bakery_dining", "10:24", "CANELÉ du JAPON 櫻川店", "<b>（二選一，擇日去）</b>約 40 分鐘", "🚃 約 24 分，回飯店取行李"],
+                    ["hotel", "11:28", "回東横INN 取行李", "短暫停留 10 分鐘", "🚃 近鐵 難波 → 近鐵奈良，約 40 分（快速急行）"],
+                    ["luggage", "12:25", "百夫長飯店 Classic 奈良", "寄放行李", "🚌 約 29 分"],
+                    ["restaurant", "13:09", "ゆき亭", "午餐", "🚶 步行約 2 分"],
+                    ["toys", "14:11", "奈良町機關玩具館", "約 1 小時", "🚃 返回飯店"],
+                    ["hotel", "15:41", "百夫長飯店 入住", "休息"]],
+                tip: "今天要搬行李，輕裝出門。若可麗露已在 10/08 吃過，上午可改成睡晚一點。"
+            },
+            {
+                c: "var(--red)", d: "10/10 (六)", t: "文禍伝雷与奈良秋の散楽", i: [
+                    ["luggage", "約 08:00", "百夫長飯店 退房", "先把行李帶去 AB飯店寄放", "🚶 步行約 10 分到 AB飯店"],
+                    ["hotel", "約 08:10", "AB飯店 奈良 寄放行李", "辦手續約 10 分；入住 15:00 起，入住前可寄放行李", "🚶 步行約 5 分到奈良駅西口バス停"],
+                    ["directions_bus", "約 08:25", "奈良駅西口バス停", "約 08:30 搭 164 號公車；班次以當日查詢為準，若錯過一班還有緩衝", "🚌 搭 7 站約 10 分到朱雀門広場前"],
+                    ["account_balance", "約 08:40", "朱雀門（平城宮跡）", "約 08:40 抵達，09:00 前到場", "🚶 步行進入活動場內"],
+                    ["redeem", "10:15", "活動場內領取演唱會周邊", "10:15 在場內領取"],
+                    ["hotel", "晚上", "AB飯店 奈良 入住", "活動結束後回飯店，最後一晚"]],
+                tip: "周邊領取與入場流程請以主辦方公告為準。行李已先寄放，可以輕裝參加活動。"
+            },
+            {
+                c: "var(--red)", d: "10/11 (日)", t: "返程回家", i: [
+                    ["hotel", "09:00", "AB飯店 退房出發", "7:30 左右起床，慢慢吃早餐", "🚃 約 1 小時 19 分到關西機場（近鐵＋南海，或機場巴士）"],
+                    ["flight_takeoff", "10:19", "抵達關西國際機場", "長榮 <b>BR131</b> 13:10 起飛（日本時間），13:10 起飛前 2.5 小時，約 10:40 前完成報到", "🛫 BR131 約 2 小時，預計 15:05 抵達桃園"],
+                    ["flight_land", "15:05", "桃園機場 第二航廈", "BR131 預定抵達時間，入境、領行李後搭捷運回家", "🚇 機場捷運 → 新北產業園區站轉環狀線回家"],
+                    ["home", "18:11", "回到台灣某處", "旅程結束，辛苦了！"]],
+                tip: "BR131 13:10 從關西機場起飛，15:05 抵達桃園第二航廈。出發前一晚把行李和票券先備好。"
+            }];
+        var n = document.getElementById("nav"), o = document.getElementById("days");
+        D.forEach(function (x, k) {
+            n.innerHTML += '<a href="#d' + k + '">Day ' + (k + 1) + '</a>';
+            var h = '<section id="d' + k + '"><div class="day"><div class="dh"><div><h2>Day ' + (k + 1) + '</h2><div class="tt">' + x.t + '</div></div><span class="dt">' + x.d + '</span></div><div class="tl">';
+            x.i.forEach(function (s, j) { h += '<div class="it' + (s[4] && j < x.i.length - 1 ? ' lk' : '') + '"><div class="ic">' + I(s[0]) + '</div><div><div class="tm">' + s[1] + '</div><div class="nm">' + L(s[2]) + '</div><div class="nt">' + s[3] + '</div></div></div>' + (s[4] && j < x.i.length - 1 ? '<div class="hop"><span class="tr">' + T(s[4]) + '</span></div>' : '') });
+            o.innerHTML += h + '</div><div class="tip">' + I('tips_and_updates') + ' ' + x.tip + '</div></div></section>'
+        });
+    </script>
+</body>
+
+</html>
